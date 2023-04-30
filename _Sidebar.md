@@ -1,3 +1,3 @@
-[[home]]
-[[new page2]]
-[[new page3]]
+* [[home]]
+* [[new page2]]
+* [[new page3]]
